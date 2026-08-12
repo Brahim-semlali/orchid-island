@@ -41,7 +41,7 @@ zip -r ../orchid-island-complete.zip . -x "*.git*" "*.idea*"
 
 ---
 
-## 🚀 2. Guide d'installation avec Docker (Pour l'ami qui reçoit le projet)
+## 🚀 2. Guide d'installation avec Docker 
 
 L'application est **100% conteneurisée**. Tout s'installe et démarre automatiquement en **une seule commande** !
 
