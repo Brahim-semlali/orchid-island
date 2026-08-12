@@ -1,0 +1,19 @@
+# Dependencies & Builds
+**/node_modules/
+**/target/
+**/build/
+**/dist/
+
+# IDE & Editor files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

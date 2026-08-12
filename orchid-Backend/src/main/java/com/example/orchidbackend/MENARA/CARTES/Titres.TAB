@@ -1,0 +1,32 @@
+!table
+!version 300
+!charset WindowsArabic
+
+Definition Table
+  Type NATIVE Charset "WindowsArabic"
+  Fields 25
+    Mappe Char (15) ;
+    Nature Char (3) ;
+    Num Integer ;
+    indice Char (3) ;
+    complement Char (10) ;
+    Type Char (10) ;
+    Nb_Bornes Smallint ;
+    Surf_Calc Float ;
+    Surf_Adop Float ;
+    Consistance Char (10) ;
+    Titre_Min1 Integer ;
+    Titre_Max1 Integer ;
+    Titre_Min2 Integer ;
+    Titre_Max2 Integer ;
+    Carnet Char (10) ;
+    Bon Char (10) ;
+    DateCB Char (10) ;
+    Reperage Char (5) ;
+    Archive Logical ;
+    Titref Char (20) ;
+    Graphic_determination Char (20) ;
+    X Float ;
+    Y Float ;
+    NOM_AFFAIRES Char (20) ;
+    autocad_elevation Decimal (2, 0) ;

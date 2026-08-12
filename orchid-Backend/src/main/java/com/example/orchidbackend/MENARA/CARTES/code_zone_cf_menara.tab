@@ -1,0 +1,12 @@
+!table
+!version 300
+!charset WindowsLatin1
+
+Definition Table
+  Type NATIVE Charset "WindowsLatin1"
+  Fields 5
+    OBJECTID Decimal (9, 0) ;
+    ID Char (10) ;
+    CODE_ZONE Char (10) ;
+    SHAPE_LENG Float ;
+    SHAPE_AREA Float ;

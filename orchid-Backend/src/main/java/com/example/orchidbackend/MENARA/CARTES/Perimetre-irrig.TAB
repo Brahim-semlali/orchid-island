@@ -1,0 +1,8 @@
+!table
+!version 300
+!charset WindowsArabic
+
+Definition Table
+  Type NATIVE Charset "WindowsArabic"
+  Fields 1
+    ID Integer ;

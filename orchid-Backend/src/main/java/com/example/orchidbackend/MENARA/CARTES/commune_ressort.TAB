@@ -1,0 +1,33 @@
+!table
+!version 700
+!charset WindowsLatin1
+
+Definition Table
+  File "temp\commune_ressort.dbf"
+  Type SHAPEFILE Charset "WindowsLatin1"
+  Fields 6
+    Objectid Decimal (9, 0) ;
+    S Decimal (9, 0) ;
+    Nom Char (50) ;
+    Id Float ;
+    Shape_leng Float ;
+    Shape_area Float ;
+begin_metadata
+"\IsReadOnly" = "FALSE"
+"\Shapefile" = ""
+"\Shapefile\PersistentCache" = "FALSE"
+"\Spatial Reference" = ""
+"\Spatial Reference\Geographic" = ""
+"\Spatial Reference\Geographic\Projection" = ""
+"\Spatial Reference\Geographic\Projection\Clause" = "CoordSys Earth Projection 3, 55, ""m"", -5.4, 33.3, 31.72786641202, 34.8717272112, 500000, 300000 Bounds (-75144415.7712, -65629318.1902) (76144415.7712, 85659513.3522)"
+"\DefaultStyles" = ""
+"\DefaultStyles\Pen" = ""
+"\DefaultStyles\Pen\LineWidth" = "1"
+"\DefaultStyles\Pen\LineStyle" = "0"
+"\DefaultStyles\Pen\Color" = "0"
+"\DefaultStyles\Pen\Pattern" = "2"
+"\DefaultStyles\Brush" = ""
+"\DefaultStyles\Brush\Pattern" = "2"
+"\DefaultStyles\Brush\Forecolor" = "16777215"
+"\DefaultStyles\Brush\Backcolor" = "16777215"
+end_metadata

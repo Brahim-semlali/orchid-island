@@ -1,0 +1,167 @@
+!Workspace
+!Version 600
+!Charset WindowsLatin1
+Open Table "Mappe" As Mappe Interactive
+Open Table "Titres" As Titres Interactive
+Open Table "Bornes" As Bornes Interactive
+Open Table "Wylaya_total3" As Wylaya_total3 Interactive
+Open Table "Perimetre-irrig" As Perimetre_irrig Interactive
+Open Table "Perimetre-urbain-projeté" As Perimetre_urbain_projeté Interactive
+Open Table "Perimetre-irrig-nouv1" As Perimetre_irrig_nouv1 Interactive
+Open Table "Perimetre-irrig-nouv2" As Perimetre_irrig_nouv2 Interactive
+Open Table "Perimetre-irrig-nouv3" As Perimetre_irrig_nouv3 Interactive
+Open Table "Mappes_ressort" As Mappes_ressort Interactive
+Open Table "code_zone_cf_gueliz" As code_zone_cf_gueliz Interactive
+Open Table "Permetre-irrig-nouv4" As Permetre_irrig_nouv4 Interactive
+Open Table "limites\ressort c.f syba" As ressort_c_f_syba Interactive
+Open Table "limites\ressort_cad_marrakech" As ressort_cad_marrakech Interactive
+Open Table "limites\ressort c.f menara" As ressort_c_f_menara Interactive
+Open Table "limites\ressort c.f gueliz" As ressort_c_f_gueliz Interactive
+Open Table "code_zone_cf_menara" As code_zone_cf_menara Interactive
+Open Table "code__zone_cf__syba" As code__zone_cf__syba Interactive
+Open Table "Communes_ressort" As Communes_ressort Interactive
+Map From Titres,Bornes,code_zone_cf_menara,code_zone_cf_gueliz,code__zone_cf__syba,ressort_c_f_gueliz,
+  ressort_c_f_menara,ressort_c_f_syba,ressort_cad_marrakech,Communes_ressort,Perimetre_irrig,Perimetre_irrig_nouv3,
+  Perimetre_irrig_nouv2,Perimetre_irrig_nouv1,Permetre_irrig_nouv4,Perimetre_urbain_projeté 
+  Position (0.0520833,0.0520833) Units "in"
+  Width 6.625 Units "in" Height 3.32292 Units "in" 
+Set Window FrontWindow() ScrollBars Off Autoscroll On
+Set Map
+  CoordSys Earth Projection 3, 55, "m", -5.4, 33.3, 31.72786641202, 34.8717272112, 500000, 300000
+  Center (243545.4109,129848.5481)
+  Zoom 165926.6314 Units "m"
+  Preserve Zoom Display Position
+  Distance Units "m" Area Units "sq m" XY Units "m"
+Set Map Layer 0 Selectable
+Set Map
+  Layer 1
+    Display Global
+    Global Pen (1,2,0)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Label Line Arrow Position Center Font ("Arial",0,8,0) Pen (1,2,0) 
+      With Nature+Num+"/"+indice+complement
+      Parallel On Auto On Overlap Off Duplicates On Offset 2
+      Visibility Zoom (0, 50000) Units "m"
+  Layer 2
+    Display Off
+    Global Pen (1,2,0)  Brush (2,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Label Line Arrow Position Right Font ("Arial",0,9,0) Pen (1,2,0) 
+      With Num
+      Parallel On Auto On Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 3
+    Display Global
+    Global Pen (2,2,16711680)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,10,16711680) Pen (1,2,0) 
+      With CODE_ZONE
+      Parallel On Auto On Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 4
+    Display Global
+    Global Pen (2,2,16711680)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,10,16711680) Pen (1,2,0) 
+      With CODE_ZONE
+      Parallel On Auto On Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 5
+    Display Global
+    Global Pen (1,2,0)  Brush (2,16777215,16777215)  Symbol (35,0,12)  Line (3,2,16711680)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line Arrow Position Above Font ("Arial",0,9,16711680) Pen (1,2,0) 
+      With ID
+      Parallel On Auto On Overlap Off Duplicates Off Offset 2
+      Visibility On
+  Layer 6
+    Display Global
+    Global Pen (1,2,0)  Brush (2,13693183,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 7
+    Display Global
+    Global Pen (1,2,0)  Brush (2,16772272,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 8
+    Display Global
+    Global Pen (1,2,0)  Brush (2,13696976,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 9
+    Display Global
+    Global Pen (1,66,16711680)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 10
+    Display Off
+    Global Pen (1,2,0)  Brush (2,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Label Line Arrow Position Right Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 11
+    Display Off
+    Global Pen (1,5,65535)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line Arrow Position Right Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 12
+    Display Off
+    Global Pen (1,5,8421631)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 13
+    Display Off
+    Global Pen (1,5,8421631)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 14
+    Display Off
+    Global Pen (1,5,8421631)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 15
+    Display Off
+    Global Pen (1,5,9474303)  Brush (2,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+  Layer 16
+    Display Off
+    Global Pen (2,5,12583104)  Brush (1,16777215,16777215)  Symbol (35,0,12)  Line (1,2,0)  Font ("Arial",0,9,0)
+    Selectable Off
+    Label Line None Position Center Font ("Arial",0,9,0) Pen (1,2,0) 
+      With ID
+      Parallel On Auto Off Overlap Off Duplicates On Offset 2
+      Visibility On
+Set Window FrontWindow() Printer
+ Name "Microsoft XPS Document Writer" Orientation Portrait Copies 1
+ Papersize 9
+Dim WorkspaceMaximizedWindow As Integer
+WorkspaceMaximizedWindow = Frontwindow()
+Set Window WorkspaceMaximizedWindow Max
+Undim WorkspaceMaximizedWindow

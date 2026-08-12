@@ -1,0 +1,63 @@
+services:
+  db:
+    image: postgis/postgis:16-3.4-alpine
+    container_name: orchid-db
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-gateone_immo_db}
+      POSTGRES_USER: ${POSTGRES_USER:-postgres}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-1234}
+    ports:
+      - "${HOST_DB_PORT:-5433}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./orchid_backup.sql.gz:/docker-entrypoint-initdb.d/01_init.sql.gz:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-postgres} -d ${POSTGRES_DB:-gateone_immo_db}"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+    networks:
+      - orchid-network
+
+  backend:
+    build:
+      context: ./orchid-Backend
+      dockerfile: Dockerfile
+    container_name: orchid-backend
+    restart: unless-stopped
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:postgresql://db:5432/${POSTGRES_DB:-gateone_immo_db}
+      SPRING_DATASOURCE_USERNAME: ${POSTGRES_USER:-postgres}
+      SPRING_DATASOURCE_PASSWORD: ${POSTGRES_PASSWORD:-1234}
+      SPRING_JPA_HIBERNATE_DDL_AUTO: ${SPRING_JPA_HIBERNATE_DDL_AUTO:-update}
+      SERVER_PORT: 9091
+    ports:
+      - "${BACKEND_PORT:-9091}:9091"
+    depends_on:
+      db:
+        condition: service_healthy
+    networks:
+      - orchid-network
+
+  frontend:
+    build:
+      context: ./orchid-frontend
+      dockerfile: Dockerfile
+      args:
+        REACT_APP_API_URL: ${REACT_APP_API_URL:-http://localhost:9091}
+    container_name: orchid-frontend
+    restart: unless-stopped
+    ports:
+      - "${FRONTEND_PORT:-3000}:80"
+    depends_on:
+      - backend
+    networks:
+      - orchid-network
+
+volumes:
+  postgres_data:
+
+networks:
+  orchid-network:
+    driver: bridge

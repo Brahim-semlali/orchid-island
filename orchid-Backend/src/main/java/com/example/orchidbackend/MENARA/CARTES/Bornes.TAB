@@ -1,0 +1,16 @@
+!table
+!version 300
+!charset WindowsArabic
+
+Definition Table
+  Type NATIVE Charset "WindowsArabic"
+  Fields 9
+    Num Char (10) Index 1 ;
+    X Float ;
+    Y Float ;
+    Nature_Titre Char (3) ;
+    Num_Titre Integer Index 2 ;
+    indice_Titre Char (3) Index 3 ;
+    Complement_Titre Char (10) ;
+    Titref Char (20) ;
+    Graphic_determination Char (20) ;
